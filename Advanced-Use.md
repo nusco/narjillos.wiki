@@ -1,4 +1,4 @@
-A few advanced uses in case you really get serious with this program:
+Here are a few advanced uses in case you really get serious with this program. All of this stuff is a work in progress, so it will change. I hope to make the scripts' arguments more user friendly in the future.
 
 * You can start an experiment with the _experiment_ command instead of the _narjillos_ command, to run it without graphics. This is really fast. It's also persistent (see below).
 
