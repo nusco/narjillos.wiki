@@ -1,6 +1,6 @@
 Here are a few advanced uses in case you really get serious with this program. All of this stuff is a work in progress, so it will change. I hope to make the scripts' arguments more user friendly in the future.
 
-* In the distribution's _build_ directory, you'll find two additional commands: _experiment_ and _petri_.
+* In the distribution's _bin_ directory, you'll find two additional commands: _experiment_ and _petri_. Run them with _./bin/experiment_ and _./bin/petri_ (reverse the slashes if you're running Windows).
 
 * You can start an experiment with _experiment_ instead of _narjillos_ to run it without graphics. This is really fast. It's also persistent (see below).
 
