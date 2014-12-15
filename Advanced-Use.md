@@ -1,6 +1,6 @@
 A few advanced uses in case you really get serious with this program:
 
-* You can start an experiment with the _experiment_ command instead of the _narjillos_ command, to run it without graphics. It's even faster than _petri_ with lights off. It's also persistent (see below).
+* You can start an experiment with the _experiment_ command instead of the _narjillos_ command, to run it without graphics. This is really fast. It's also persistent (see below).
 
 * You can run the program with _petri_ instead of _narjillos_ to make it persistent. The program will save the experiment to an _.exp_ file at regular intervals. If you interrupt the experiment for any reason (like restarting your computer), you can pass this file as a parameter to either _experiment_ or _petri_, and pick up the experiment from the last save. This allows you to run very long experiments. You can start an experiment in _experiment_, run it for a while, interrupt it and then pick it back up in _petri_ to see what happened.
 
