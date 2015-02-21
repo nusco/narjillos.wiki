@@ -4,7 +4,7 @@ Here are a few advanced uses in case you really get serious with this program. A
 
 * Start an experiment with _experiment_ instead of _narjillos_ to run it without graphics. This is really fast. It's also persistent (see below).
 
-* Run _petri_ or _experiment_ with the _--persistent_ argument to save the experiment to an _.exp_ file every 10.000 ticks. If you interrupt the experiment for any reason (like restarting your computer), you can pass the name of these files (without extension) as a parameter to either _experiment_ or _petri_. If you do this, the command will pick up the experiment from the last saved state. This allows you to run very long experiments. You can even start an experiment in _experiment_, run it for a while at maximum speed, interrupt it and then pick it back up in _petri_ to see what happened.
+* Run _petri_ or _experiment_ with the _--persistent_ argument to save the experiment to an _.exp_ file every 10.000 ticks. If you interrupt the experiment for any reason (like restarting your computer), you can pass the name of this file as a parameter to either _experiment_ or _petri_. If you do this, the command will pick up the experiment from the last saved state. This allows you to run very long experiments. You can even start an experiment in _experiment_, run it for a while at maximum speed, interrupt it and then pick it back up in _petri_ to see what happened.
 
 * Experiments are deterministic. Each experiment has a name composed of a random seed, plus the current version of the application. Experiments with the same identifier will give exactly the same results over time.
 
