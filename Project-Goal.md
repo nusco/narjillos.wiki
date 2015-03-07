@@ -19,11 +19,11 @@ Narjillos already do symmetrical arms races: snake-like swimmers tend to become 
 To get an inter-species arms race, I need two things.
 
 1. I almost certainly need **Complex Interactions** between the creatures, because they can't compete in asymmetrical ways if they don't interact. Right now, all they do is steal food from each other. That doesn't cut it–you won't make me go "wow" by getting to the food one second earlier. So, Complex Interactions come early in my to-do list.
-2. Oh, and I also need to have species. Doh! As it turns out, that's another interesting problem.
+2. Oh, and I also need to have species. Doh! As it turns out, that's its own challenge.
 
 ### Getting to Speciation
 
-"Species" are (to simplify my biology) different strands of DNA. When different species evolve out of a shared ancestor, that process is called [**Speciation**](http://en.wikipedia.org/wiki/Speciation). Guess what–Speciation is another hairy problem in Artificial Life. Most systems (including the current version of Narjillos) quickly converge on a single species. This dominating species takes over the world and drives everyone else to a quick extinction. So, how do simulations get those species to diverge?
+"Species" are (to simplify my biology) different strands of DNA. When different species evolve out of a shared ancestor, that process is called [**Speciation**](http://en.wikipedia.org/wiki/Speciation). Guess what–Speciation is a hairy problem in Artificial Life. Most systems (including the current version of Narjillos) quickly converge on a single species. This dominating species takes over the world and drives everyone else to a quick extinction. So, how do simulations get those species to diverge?
 
 Many simulations encourage [**Allopatric Speciation**](http://en.wikipedia.org/wiki/Allopatric_speciation): essentially, you build a wall in the world, and watch different species evolve on the two sides of the wall. But remember, my ultimate goal is an Asymmetric Arms Race. For that to happen, I need Complex Interactions, so I probably need the separate species to come back together at some point and interact the hell out of each other. But here is a problem: in the current simulation, the newly reunited species probably won't stay separate. Instead, one of them will take over the other, and soon we'll be back where we started, stuck with a single species. So I need something better than Allopatric Speciation–I need species to diverge and stay distinct while sharing the same geographic environment. That's called [**Sympatric Speciation**](http://en.wikipedia.org/wiki/Sympatric_speciation).
 
