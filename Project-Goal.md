@@ -10,9 +10,9 @@ To get ever more complex creatures, I need to make the system ever more complex,
 
 ### Getting to Arms Races
 
-Why do creatures in nature become increasingly complex? They do because they're living in an increasingly complex ecosystem–one made up of other creatures. This triggers something called an *Evolutionary Arms Race*: creatures become more complex and specialized by competing with other creatures.
+Why do creatures in nature become increasingly complex? They do because they're living in an increasingly complex ecosystem–one made up of other creatures. This triggers something called an **Evolutionary Arms Race**: creatures become more complex and specialized by competing with other creatures.
 
-There are two kinds of arms races. In a _Symmetrical Arms Race_, the creatures compete with other creatures of the same species, like the pines in a forest growing higher than their neighbors to catch some extra sunlight. In an [**Asymmetrical Arms Race**](http://en.wikipedia.org/wiki/Evolutionary_arms_race), two or more different species compete with each other–like cheetas and gazelles.
+There are two kinds of arms races. In a **Symmetrical Arms Race**, the creatures compete with other creatures of the same species, like the pines in a forest growing higher than their neighbors to catch some extra sunlight. In an [**Asymmetrical Arms Race**](http://en.wikipedia.org/wiki/Evolutionary_arms_race), two or more different species compete with each other–like cheetas and gazelles.
 
 Narjillos already do symmetrical arms races: snake-like swimmers tend to become longer and thinner to beat their peers to the food. This fratricide arms race is the force that shapes the creatures' current bodies. The hard problem is getting an Asymmetrical Arms Race, which should result in more interesting, very specialized creatures that have that "wow" effect.
 
@@ -23,7 +23,7 @@ To get an inter-species arms race, I need two things.
 
 ### Getting to Speciation
 
-"Species" are different strands of similar DNA that live together in the same environment. When different species evolve out of a shared ancestor, that process is called [**Speciation**](http://en.wikipedia.org/wiki/Speciation). Guess what–Speciation is another hairy problem in Artificial Life. Most systems (including the current version of Narjillos) quickly converge on a single species. This dominating species takes over the world and drives everyone else to a quick extinction. So, how do simulations get those species to diverge?
+"Species" are (to simplify my biology) different strands of DNA. When different species evolve out of a shared ancestor, that process is called [**Speciation**](http://en.wikipedia.org/wiki/Speciation). Guess what–Speciation is another hairy problem in Artificial Life. Most systems (including the current version of Narjillos) quickly converge on a single species. This dominating species takes over the world and drives everyone else to a quick extinction. So, how do simulations get those species to diverge?
 
 Many simulations encourage [**Allopatric Speciation**](http://en.wikipedia.org/wiki/Allopatric_speciation): essentially, you build a wall in the world, and watch different species evolve on the two sides of the wall. But remember, my ultimate goal is an Asymmetric Arms Race. For that to happen, I need Complex Interactions, so I probably need the separate species to come back together at some point and interact the hell out of each other. But here is a problem: in the current simulation, the newly reunited species probably won't stay separate. Instead, one of them will take over the other, and soon we'll be back where we started, stuck with a single species. So I need something better than Allopatric Speciation–I need species to diverge and stay distinct while sharing the same geographic environment. That's called [**Sympatric Speciation**](http://en.wikipedia.org/wiki/Sympatric_speciation).
 
