@@ -2,7 +2,7 @@
 
 Every science has a dream. Physicists want the Grand Unified Theory; computer scientists want Artificial Intelligence; and [_in silico_](http://en.wikipedia.org/wiki/In_silico) biologists want [**Open-Ended Evolution**](http://www.academia.edu/1875821/Exploring_the_Concept_of_Open-Ended_Evolution).
 
-In Open-Ended Evolution, simulated creatures evolve indefinitely, becoming ever more interesting and complex–just like they do in the real world. Unfortunately, any creature only becomes as complex as it needs to be in its ecosystem. Nature is parsimonious: why evolve something complex when your ecosystem doesn't reward you for that? The real world is very complex, but simulated ecosystem generally aren't. That's why artificial creatures get complex up to a point, and then happily stay there.
+In Open-Ended Evolution, simulated creatures evolve indefinitely, becoming ever more interesting and complex–just like they do in the real world. In nature, however, creatures only becomes as complex as they needs to be in their own ecosystem. Why evolve something complex when your ecosystem doesn't reward you for that? Simulated ecosystems are not nearly as complex as the real world, so artificial creatures get complex up to a point, and then stop evolving.
 
 In Narjillos, I'm not even aiming for the holy grail of Open-Ended Evolution. I'll be happy if I reach a simpler goal: the creatures become interesting enough that I go "wow". The current program falls short of my (not overly high) "wow" threshold. It can evolve good snake-like or bipedal swimmers, but they don't get any more interesting than that.
 
@@ -10,7 +10,7 @@ To get ever more complex creatures, I need to make the system ever more complex,
 
 ### Getting to Arms Races
 
-Why do creatures in nature become increasingly complex? They do because they're living in an increasingly complex ecosystem–one made up of other creatures. This triggers something called an **Evolutionary Arms Race**: creatures become more complex and specialized by competing with other creatures, who are becoming more complex themselves.
+Creatures in nature become increasingly complex because they're living in an increasingly complex ecosystem–one made up of other creatures. This triggers something called an **Evolutionary Arms Race**: creatures become more complex and specialized by competing with other creatures, who are becoming more complex themselves.
 
 There are two kinds of arms races. In a **Symmetrical Arms Race**, the creatures compete with other creatures of the same species, like the pines in a forest growing higher than their neighbors to catch some extra sunlight. In an [**Asymmetrical Arms Race**](http://en.wikipedia.org/wiki/Evolutionary_arms_race), two or more different species compete with each other–like cheetas and gazelles.
 
@@ -27,11 +27,16 @@ To get an inter-species arms race, I need two things.
 
 Many simulations encourage [**Allopatric Speciation**](http://en.wikipedia.org/wiki/Allopatric_speciation): essentially, you build a wall in the world, and watch different species evolve on the two sides of the wall. But remember, my ultimate goal is an Asymmetric Arms Race. For that to happen, I need Complex Interactions, so I probably need the separate species to come back together at some point and interact the hell out of each other. But here is a problem: in the current simulation, the newly reunited species probably won't stay separate. Instead, one of them will take over the other, and soon we'll be back where we started, stuck with a single species. So I need something better than Allopatric Speciation–I need species to diverge and stay distinct while sharing the same geographic environment. That's called [**Sympatric Speciation**](http://en.wikipedia.org/wiki/Sympatric_speciation).
 
-Now, that's where it gets interesting. [It seems](https://mitpress.mit.edu/sites/default/files/titles/content/alife13/978-0-262-31050-5-ch020.pdf) that you can get long-term Sympatric Specialition _in silico_ if you have two things: [**Assortative Mating**](http://en.wikipedia.org/wiki/Sexual_reproduction) and an environment that supports [**Ecological Niches**](http://en.wikipedia.org/wiki/Ecological_niche). To get Assortative Mating, you also need [**Sexual Reproduction**](http://en.wikipedia.org/wiki/Sexual_reproduction).
+Now, that's where it gets interesting. [It seems](https://mitpress.mit.edu/sites/default/files/titles/content/alife13/978-0-262-31050-5-ch020.pdf) that you can get long-term Sympatric Specialition _in silico_ if you have two things:
 
-Currently, Narjillos doesn't have Ecological Niches: all creatures make their living the same way, by swimming to food. To get Niches, I need to have more complex and flexible models for the creature's bodies, and once again I need Complex Interactions–for example, creatures eating each other. I might also need a [**Self-Regulating Ecosystem**](http://en.wikipedia.org/wiki/Gaia_hypothesis) of some kind, even if I don't know yet which shape that would take. Otherwise, one dominant species can still cover all the Ecological Niches by itself.
+* An environment that supports [**Ecological Niches**](http://en.wikipedia.org/wiki/Ecological_niche). If there are no niches that force creatures to specialize, then there is no reason not to have a single generalist species.
+* Once the crearures start specializing, you need some mechanism to discourage the nascent species from merging back into a single species, opposing the divergent push of ecological niches. This mechanism can be [**Assortative Mating**](http://en.wikipedia.org/wiki/Sexual_reproduction): a creature must be more likely or willing to mate with another similar creature, rather than a different one. Assortative Mating keeps the species separate, but to get Assortative Mating, you also need [**Sexual Reproduction**](http://en.wikipedia.org/wiki/Sexual_reproduction): two creatures mix their genes to reproduce.
 
-Another challenge is that Narjillos doesn't even have Sexual Reproduction yet. If I want Assortative Mating, then Sexual Reproduction is the only way through. So, I need to add both items to the Grand Plan. And here it is.
+Currently, there are no Ecological Niches in Narjillos. All creatures make their living the same way, by swimming to food. To get niches, I need to have more complex and flexible models for the creature's bodies, and once again I need Complex Interactions–for example, creatures eating each other. I might also need a [**Self-Regulating Ecosystem**](http://en.wikipedia.org/wiki/Gaia_hypothesis) of some kind, even if I don't know yet which shape that would take. Otherwise, one dominant species can still cover all the Ecological Niches by itself. I didn't think enough about this stuff yet.
+
+Another challenge is that Narjillos reproduce by cloning themselves. If I want Assortative Mating, then I need Sexual Reproduction instead. So, I need to add both items to the Grand Plan.
+
+And here it is...
 
 ### The Grand Plan
 
