@@ -4,7 +4,7 @@ Every science has a dream. Physicists want the Grand Unified Theory; computer sc
 
 In Open-Ended Evolution, simulated creatures evolve indefinitely, becoming ever more interesting and complex–just like they do in the real world. In nature, however, creatures only becomes as complex as they needs to be in their own ecosystem. Why evolve something complex when your ecosystem doesn't reward you for that? Simulated ecosystems are not nearly as complex as the real world, so artificial creatures get complex up to a point, and then stop evolving.
 
-In Narjillos, I'm not even aiming for the holy grail of Open-Ended Evolution. I'll be happy if I reach a less-than-holy grail: the creatures become interesting enough that I go "wow". The current program falls short of my (not overly high) "wow" threshold. It can evolve good snake-like or bipedal swimmers, but they don't get any more interesting than that.
+In Narjillos, I'm not even aiming for the holy grail of Open-Ended Evolution. I'll be happy if I reach a more humble goal: the creatures become interesting enough that I go "wow". The current program falls short of my (not overly high) "wow" threshold. It can evolve good snake-like or bipedal swimmers, but they don't get any more interesting than that.
 
 To get ever more complex creatures, I need to make the system ever more complex, which means more and more simulation code. Not good. The alternative, as ever, is to look at nature.
 
