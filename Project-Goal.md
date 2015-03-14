@@ -44,9 +44,9 @@ And here it is...
 
 Here are the goals of Narjillos:
 
-1. A _Self-Regulating Ecosystem_, and then _Ecological Niches_.
-2. _Sexual Reproduction_, and then _Assortative Mating_.
-3. _Complex Interactions_ between the creatures.
+1. _Complex Interactions_ between the creatures.
+2. A _Self-Regulating Ecosystem_, and then _Ecological Niches_.
+3. Maybe _Sexual Reproduction_, and then _Assortative Mating_.
 
 _1_ and _2_ should result in _Speciation_. Speciation plus _3_ might get the final prize: an _Asymmetric Arms Race_.
 
