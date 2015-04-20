@@ -20,7 +20,7 @@ Narjillos already engage in symmetrical arms races. Snake-like swimmers tend to 
 
 To get an arms race between species, I need two things.
 
-1. I almost certainly need **Complex Interactions** between the creatures, because they can't compete asymmetrically if they don't interact. Right now, all they do is steal food from each other. That doesn't cut it–you won't make me go "wow" by getting slighly longer feet that get you to the food one fraction of a second earlier. So, Complex Interactions come early in my to-do list.
+1. I almost certainly need **Complex Interactions** between the creatures, because they can't compete asymmetrically if they don't interact. Right now, all they do is steal food from each other. That doesn't cut it–you won't make me go "wow" by getting slightly longer feet that get you to the food one fraction of a second earlier. So, Complex Interactions come early in my to-do list.
 2. Oh, and I also need to have species. Doh! As it turns out, that's its own challenge.
 
 ### Getting to Speciation
