@@ -12,9 +12,9 @@ Run _narjillos_ or _experiment_ with the _-h_ argument to see their command-line
 
         narjillos 774012997-0.3.0
 
-4. If I see interesting stuff, I close _narjillos_ and pick up the experiment again in _experiment_:
+4. If I see interesting stuff, I close _narjillos_ and pick up the experiment again in _experiment_. Don't forget the _-p_ to keep persisting it:
 
-        experiment 774012997-0.3.0
+        experiment 774012997-0.3.0 -p
 
 5. I go back to 2.
 
