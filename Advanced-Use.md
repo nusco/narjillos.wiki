@@ -1,9 +1,21 @@
-Here are a few advanced uses in case you really get serious with this program. All of this stuff is a work in progress, so it will change. I hope to make the scripts' arguments more user friendly in the future.
+Here are a few advanced uses in case you really get serious with this program. All of this stuff is a work in progress, so it will change. Please don't expect anything to be stable until version 1.0.0.
 
-* In the distribution's _bin_ directory, you'll find two additional commands: _experiment_ and _petri_. Run them with _./bin/experiment_ and _./bin/petri_ (reverse the slashes if you're running Windows). In particular, _experiment_ runs without graphics, so it's really fast.
+In the distribution's _bin_ directory, you'll find an additional commands named _experiment_. It's a large dish that runs without graphics and parallelizes calculations a lot, so it's really fast – especially if you run it on multiple cores. Run it with _bin/experiment_ (or _bin\experiment_ if you're running Windows).
 
-* Run _petri_ or _experiment_ with the _--persistent_ argument to save the experiment to an _.exp_ file every 10.000 ticks. If you interrupt the experiment for any reason (like restarting your computer), you can pass the name of this file as a parameter to either _experiment_ or _petri_. If you do this, the command will pick up the experiment from the last saved state. This allows you to run very long experiments. You can even start an experiment in _experiment_, run it for a while at maximum speed, interrupt it and then pick it back up in _petri_ to see what happened.
+Run _narjillos_ or _experiment_ with the _-h_ argument to see their command-line arguments. In particular, for both programs you can use _-p_ (or _--persistent_) to save the experiment to an _.exp_ file every 10 minutes. If you interrupt the experiment for any reason, you can pass the name of this file as an argument to either _narjillos_ or _experiment_ and pick up the experiment from the last saved state. This allows you to run very long experiments. My tipical workflow is:
 
-* Experiments are deterministic. Each experiment has a name composed of a random seed, plus the current version of the application. Experiments with the same identifier will give exactly the same results over time.
+1. I start an experiment with _experiment -p_ and run it for a while at blazing speed.
 
-* Very long experiments need a lot of memory to store the history of the gene pool, so your simulation will run out of memory at some point. To avoid that, both _petri_ and _experiment_ allocate a lot of memory when starting the JVM. In contrast, the default _narjillos_ doesn't - so it will eventually fail if you leave it running for a very long time. If you want to allocate more or less memory in either _experiment_ or _petri_, you can edit the _-Xmx4096M_ and _-Xms4096M_ arguments in the two scripts.
+2. After a while, I kill the process, that leaves behind an _.exp_ file (say, _774012997-0.3.0.exp_).
+
+3. I load the file in _narjillos_ to see what is happening:
+
+        narjillos 774012997-0.3.0
+
+4. If I see interesting stuff, I close _narjillos_ and pick up the experiment again in _experiment_:
+
+        experiment 774012997-0.3.0
+
+5. I go back to 2.
+
+Experiments are deterministic. Each experiment has a name composed of a random seed, plus the current version of the application. Experiments with the same identifier will give exactly the same results over time.
