@@ -1,6 +1,6 @@
 Here are a few advanced uses in case you really get serious with this program. All of this stuff is a work in progress, so it will change. Please don't expect anything to be stable until version 1.0.0.
 
-In the distribution's _bin_ directory, you'll find an additional commands named _experiment_. It's a large dish that runs without graphics and parallelizes calculations a lot, so it's really fast – especially if you run it on multiple cores. Run it with _bin/experiment_ (or _bin\experiment_ if you're running Windows).
+In the distribution's _bin_ directory, you'll find an additional command named _experiment_. It's a large dish that runs without graphics and parallelizes calculations a lot, so it's really fast – especially if you run it on multiple cores. Run it with _bin/experiment_ (or _bin\experiment_ if you're running Windows).
 
 Run _narjillos_ or _experiment_ with the _-h_ argument to see their command-line arguments. In particular, for both programs you can use _-p_ (or _--persistent_) to save the experiment to an _.exp_ file every 10 minutes. If you interrupt the experiment for any reason, you can pass the name of this file as an argument to either _narjillos_ or _experiment_ and pick up the experiment from the last saved state. This allows you to run very long experiments. My tipical workflow is:
 
