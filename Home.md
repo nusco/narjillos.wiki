@@ -9,6 +9,6 @@ Welcome to the Narjillos wiki. You probably got here from the [official site](ht
 
 * [[Project Goal]]
 
-* [[Developing]]
+* [[Contributing]]
 
 * [[Credits]]
