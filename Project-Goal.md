@@ -45,7 +45,7 @@ To wrap it all up, here are the goals of Narjillos:
 1. _Complex Interactions_ between the creatures.
 2. A _Self-Regulating Ecosystem_, that creates _Ecological Niches_.
 3. If _1_ and _2_ still don't trigger speciation, then I might need _Sexual Reproduction_, and then _Assortative Mating_. But it looks like I have some speciation going on already.
-4. Once I have speciation, I hope that I'll get closer to an _Asymmetric Arms Race_.
+4. Once I have speciation, I hope that I'll get closer to an _Asymmetrical Arms Race_.
 5. The Arms Race might help the system evolve a creature that makes me go "wow".
 
 (All that being said, this is just a plan. It will keep changing as I groom, pivot, or abandon this project. The real, short-term goal of Narjillos is to have fun. In that respect, it's working great.)
