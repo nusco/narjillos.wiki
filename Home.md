@@ -7,7 +7,7 @@ For the dedicated amateur scientist:
   * [[Analyzing Data]]  
 
 For contributors:  
-  * [[Contributing]]
+  * [[Running the Code]]
   * [Contributor Code of Conduct](https://github.com/nusco/narjillos/blob/master/code_of_conduct.md)
 
 * [[Credits]]
