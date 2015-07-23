@@ -2,7 +2,7 @@ Here are a few advanced uses in case you really get serious with this program. A
 
 ### How to run a long experiment
 
-If you start _narjillos_ with the _-fast_ option, then it runs in _Fast Mode_: no graphics and parallel calculations. It's quite fast, especially if you run it on multiple cores.
+If you start _narjillos_ with the _-fast_ option, then it runs in _Fast Mode_: no graphics, parallel calculations. It's quite fast, especially if you run it on multiple cores.
 
 Run _narjillos --help_ to see other command-line arguments. In particular, you can use _-p_ (or _--persistent_) to save the experiment to an _.exp_ file every 10 minutes. If you interrupt the experiment for any reason, you can pass the name of this file as an argument to _narjillos_ and pick up the experiment from the last saved state. This allows you to run very long experiments. My tipical workflow is:
 
