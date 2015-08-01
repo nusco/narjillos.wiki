@@ -1,5 +1,7 @@
 Here are a few advanced uses in case you really get serious with this program. All of this stuff is a work in progress, so it will change. Please don't expect anything to be stable until version 1.0.0.
 
+If you're have the soul of a scientist in you, see the page on [[Analyzing Data]] for more cool stuff.
+
 ### How to run a long experiment
 
 If you start _narjillos_ with the _-fast_ option, then it runs in _Fast Mode_: no graphics, parallel calculations. It's quite fast, especially if you run it on multiple cores.
