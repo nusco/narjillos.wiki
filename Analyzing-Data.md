@@ -14,8 +14,8 @@ Alternately, can also ask the browser to generate 1000 random DNAs and have fun 
 
 ## The Lab
 
-<TODO>
+TODO>
 
 ## Workflow Examples
 
-<TODO>
+TODO>
