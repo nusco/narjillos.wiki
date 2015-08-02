@@ -18,17 +18,17 @@ If you interrupt the experiment for any reason, you can pass the name of this fi
 
 1. I start an experiment and let it run for at least the first 10 minutes:
 
-    _narjillos --fast --persistent_
+        _narjillos --fast --persistent_
 
 2. After a while, I kill the process and look for the _.exp_ file that it left behind, named something like _774012997-0.5.0.exp_.
 
 3. I load the file in normal (non-Fast) mode to get the graphics and see what is happening:
 
-    narjillos 774012997-0.5.0
+        narjillos 774012997-0.5.0
 
 4. If I decide to continue the experiment then I exit the program and pick up from when I started using Fast Mode:
 
-    narjillos 774012997-0.3.0 --fast
+        narjillos 774012997-0.3.0 --fast
 
 Note when you load the experiment from a file, it's automatically persisted - so you don't need the _--persistent_ option.
 
