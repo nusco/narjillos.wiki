@@ -9,6 +9,6 @@ If you want to explore the source or contribute:
   * [[Running the Code]]
   * [Contributor Code of Conduct](https://github.com/nusco/narjillos/blob/master/code_of_conduct.md)
 
-If you want to know more about the project:
-    * [[Project Goal]].
-    * [[Credits]]
+If you want to know more about the project:  
+    * [[Project Goal]]  
+    * [[Credits]]  
