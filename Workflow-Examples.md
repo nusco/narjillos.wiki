@@ -2,7 +2,7 @@ To begin, run a persistent history, without graphics, storing historical informa
 
     narjillos --fast --persistent -history
 
-Let it run for a while. It will save the experiment to a file every ten minutes. The name of the file will be something like _143146345-0.5.0.exp_ (the filename format is _\<random experiment seed>-|<version of narjillos>).exp_).
+Let it run for a while. It will save the experiment to a file every ten minutes. The name of the file will be something like _143146345-0.5.0.exp_ (the filename format is _\<random experiment seed>-\<version of narjillos>).exp_).
 
 The experiment file contains the current state of the experiment, and also a whole lot of historical information that you can peek into with the _lab_ and _dnabrowser_ programs. Here are some of the things you can do.
 
