@@ -1,4 +1,6 @@
-Welcome to the Narjillos wiki. You probably come from the [official site](http://nusco.github.io/narjillos/), where you can find all the basic instructions.
+If you just want to run Narjillos and understand what's happening:  
+  * [Official Page](http://nusco.github.io/narjillos/) with all the basics.  
+  * [[Some More Features]]
 
 If you want to dig into mad science:  
   * [[Running Experiments]]
