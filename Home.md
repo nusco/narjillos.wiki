@@ -5,6 +5,7 @@ Welcome to the Narjillos wiki. You probably got here from the [official site](ht
 For the dedicated amateur scientist:  
   * [[Running Experiments]]
   * [[Analyzing Data]]  
+  * [[Workflow Examples]]  
 
 For contributors:  
   * [[Running the Code]]
