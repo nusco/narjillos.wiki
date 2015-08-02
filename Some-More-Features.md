@@ -6,7 +6,7 @@ You can increase the speed of the simulation with __p__ and decrease it with __o
 * Real Time (the default)
 * High Speed (as fast as your computer can go)
 
-If you want to go even faster, you can switch the lights with __l__. With the lights off, the program doesn't have to render the dish, so it generally runs faster. (However, this is still much slower than [running the program without any graphics](https://github.com/nusco/narjillos/wiki/Running-Experiments) - so if you want real speed, then exit the program and restart it with the _--fast_ argument).
+If you want to go even faster, you can switch the lights with __l__. With the lights off, the program doesn't have to render the dish, so High Speed is higher. (However, this is still much slower than [running the program without any graphics](https://github.com/nusco/narjillos/wiki/Running-Experiments) - so if you want _real_ speed, then exit the program and restart it with the _--fast_ argument).
 
 ### Infrared
 
