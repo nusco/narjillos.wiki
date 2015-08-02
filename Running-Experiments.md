@@ -18,7 +18,7 @@ If you interrupt the experiment for any reason, you can pass the name of this fi
 
 1. I start an experiment and let it run for at least the first 10 minutes:
 
-        _narjillos --fast --persistent_
+        narjillos --fast --persistent
 
 2. After a while, I kill the process and look for the _.exp_ file that it left behind, named something like _774012997-0.5.0.exp_.
 
