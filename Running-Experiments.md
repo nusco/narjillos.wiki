@@ -4,7 +4,7 @@ The key to running experiment are the _--fast_ and _--persistent_ options.
 
     narjillos --fast
 
-This runs the program in _Fast Mode_: there are no graphics, and the calculations are executed in parallel (depending on how many cores your CPU has). It's quite fast, especially if you run it on multiple cores. So you don't have to wait days for evolution to do its job: you can get some interesting results in a few tens of minutes.
+This runs the program in _Fast Mode_: there are no graphics, and the calculations are executed in parallel (depending on how many cores your CPU has). It's quite fast, especially if you run it on multiple cores. So you don't have to wait many hours for evolution to do its job: you can get some interesting results in a few tens of minutes.
 
 ## _--persistent_
 
