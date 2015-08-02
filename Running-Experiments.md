@@ -20,8 +20,6 @@ If you interrupt the experiment for any reason, you can pass the name of this fi
 
     _narjillos --fast --persistent_
 
-(I actually use the shorter forms of the arguments: _narjillos -f -p_).
-
 2. After a while, I kill the process and look for the _.exp_ file that it left behind, named something like _774012997-0.5.0.exp_.
 
 3. I load the file in normal (non-Fast) mode to get the graphics and see what is happening:
