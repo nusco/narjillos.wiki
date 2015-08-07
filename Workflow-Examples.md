@@ -1,4 +1,4 @@
-To begin, run a persistent history, without graphics, storing historical information:
+To begin, run an experiment without graphics, persistent, and storing historical information:
 
     narjillos --fast --persistent -history
 
