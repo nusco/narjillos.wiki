@@ -10,4 +10,4 @@ If you want to go even faster, you can switch the lights with __l__. With the li
 
 ### Demo Mode
 
-Press _Ctrl+D_ to toggle Demo Mode. It's good when you just want to lay back and do some narjillo-watching: it selects a creature (or egg) at random, and it switches to a new one every few seconds.
+Press __Ctrl+D__ to toggle Demo Mode. It's good when you just want to lay back and do some narjillo-watching: it selects a creature (or egg) at random, and it switches to a new one every few seconds.
