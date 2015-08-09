@@ -26,6 +26,6 @@ To get started with the source code:
 
 6. Use _gradle tasks_ to see a few additional tasks. Tasks that require additional arguments are easier to run via the _g_ script. For example:
 
-        g experiment --persistence
+        g dnabrowser --random
 
 If you ever get stuck or have any questions, just contact me on GitHub, or open an issue.
