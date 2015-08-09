@@ -26,7 +26,7 @@ Now open the file with the DNA browser:
 
     ./bin/dnabrowser germline.txt
 
-You will see the original ancestor on the screen. Walk through generations with the left/right arrows, until you reach the primary DNA. See how evolution is shaping the body of the creatures?
+You will see the original ancestor on the screen. Walk through generations with the left/right arrows, until you reach the current primary DNA. See how evolution is shaping the body of the creatures?
 
 ### Analyze history in a spreadsheet
 
