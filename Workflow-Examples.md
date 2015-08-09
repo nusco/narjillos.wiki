@@ -1,14 +1,14 @@
 To begin, run an experiment without graphics, persistent, and storing historical information:
 
-    narjillos --fast --persistent -history
+    narjillos --fast --persistent --history
 
-Let it run for a while. It will save the experiment to a file every ten minutes. The name of the file will be something like _143146345-0.5.0.exp_ (the filename format is _\<random experiment seed>-\<version of narjillos>.exp_).
+Let it run for a while. The experiment will be saved to a file every ten minutes, and this file will also include history (like the whole genealogical tree). The name of the file will be something like _143146345-0.5.0.exp_. The filename format is _\<random experiment seed>-\<version of narjillos>.exp_.
 
 The experiment file contains the current state of the experiment, and also a whole lot of historical information that you can peek into with the _lab_ and _dnabrowser_ programs. Here are some of the things you can do.
 
 ### See the path of evolution
 
-Identify the "primary" DNA in the current gene pool - that is, the DNA that is the least different from other DNAs in the current pool. This is an example of "successfull" DNA.
+Identify the "primary" DNA in the current gene pool - that is, the DNA that is the least different from other DNAs in the current pool. This is an example of "successful" DNA.
 
     ./bin/lab 143146345-0.5.0.exp --primary
 
@@ -28,7 +28,7 @@ You will see the original ancestor on the screen. Walk through generations with 
 
 The experiment contains historical data, like the population or the amount of food at various points in time. You can export this data as a CSV, where each line is a sample:
 
-    ./bin/lab 143146345-0.5.0.exp -history > history.csv
+    ./bin/lab 143146345-0.5.0.exp --history > history.csv
 
 Open the _history.csv_ file in a spreadsheet and have fun making charts, or anything you want to do with it.
 
