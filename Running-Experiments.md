@@ -1,4 +1,4 @@
-The key to running experiment are the _--fast_ and _--persistent_ options.
+The key to running experiments are the __--fast__ and __--persistent__ options.
 
 ## _--fast_
 
@@ -30,7 +30,7 @@ If you interrupt the experiment for any reason, you can pass the name of this fi
 
         narjillos 774012997-0.3.0 --fast
 
-Note when you load the experiment from a file, it's automatically persisted - so you don't need the _--persistent_ option.
+Note when you load the experiment from a file, it's automatically persisted - so you don't need the __--persistent__ option.
 
 5. I go back to 2.
 
