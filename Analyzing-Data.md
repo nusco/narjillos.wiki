@@ -10,10 +10,10 @@ A "germline file" is a file that contains one DNA document per line. It can cons
 
 Alternately, you can ask the browser to generate 1000 random DNAs and have fun looking at all the different shapes:
 
-    ./bin/dnabrowser -random
+    ./bin/dnabrowser --random
 
 ## The Lab
 
-If you run an persistent experiment with the _-history_ argument, it will store historical information about the experiment, including the whole gene pool. After that, you can extract the history from the file with the _lab_ program. Run it with _--help_ to see all the options.
+If you run an persistent experiment with the __--history__ argument, it will store historical information about the experiment, including the whole gene pool. After that, you can extract the history from the file with the _lab_ program. Run it with __--help__ to see all the options.
 
 Look at [[Workflow Examples]] to see some of the things you can do.
