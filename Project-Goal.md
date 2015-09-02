@@ -1,7 +1,5 @@
 ### The Less-than-Holy Grail
 
-Here is what I'm trying to achieve with Narjillos.
-
 Every science has a dream. Physicists want the Grand Unified Theory; computer scientists want Artificial Intelligence; and [_in silico_](http://en.wikipedia.org/wiki/In_silico) biologists want [**Open-Ended Evolution**](http://www.academia.edu/1875821/Exploring_the_Concept_of_Open-Ended_Evolution).
 
 In Open-Ended Evolution, simulated creatures evolve indefinitely, becoming ever more interesting and complex–just like they do in the real world. But nature doesn't like complexity: why should a creature become complex if it's living in a simple ecosystem? Simulated ecosystems are not nearly as complex as the real world, so artificial creatures get complex up to a point, and then stop evolving.
