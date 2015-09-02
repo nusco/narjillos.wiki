@@ -14,6 +14,12 @@ Saves the experiment to an _.exp_ file ten minutes after starting it, and then u
 
 If you interrupt the experiment for any reason, you can pass the name of this file as an argument to _narjillos_ and pick up the experiment from the last saved state. This allows you to run very long experiments.
 
+## _--history_
+
+    narjillos --persistent --history
+
+This saves both the state of the dish, and the experiment history. (As of the latest commit, the history goes to a separate _.history_ file - I'll unify the _.exp_ and _.history_ files soon). The history is useful for [lab analysis](https://github.com/nusco/narjillos/wiki/Analyzing-Data).
+
 ## My workflow for long experiments
 
 1. I start an experiment and let it run for at least the first 10 minutes:
