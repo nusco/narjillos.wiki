@@ -1,26 +1,26 @@
 To begin, run an experiment without graphics, persistent, and storing historical information:
 
-    narjillos --fast --persistent --history
+    narjillos --fast --save
 
 You can also use the short forms of arguments:
 
-    narjillos -f -p -h
+    narjillos -f -s
 
-Let it run for a while. The experiment will be saved to an _.exp_ file every ten minutes, and the history (like the whole genealogical tree) will be saved to an _.history_ file. The name of the file will be something like _143146345-0.5.0.history_. The filename format is _\<random experiment seed>-\<version of narjillos>.history_.
+Let it run for a while. The experiment will be saved to an _.exp_ file every ten minutes, and the history (like the whole genealogical tree) will be saved every few seconds to the same file. The name of the file will be something like _143146345-0.5.0.exp_. The filename format is _\<random experiment seed>-\<version of narjillos>.exp_.
 
-The history file contains a whole lot of information that you can peek into with the _lab_ and _dnabrowser_ programs. Here are some of the things you can do.
+The experiment file contains a whole lot of information that you can peek into with the _lab_ and _dnabrowser_ programs. Here are some of the things you can do.
 
 ### See the path of evolution
 
 Identify the "primary" DNA in the current gene pool - that is, the DNA that is the least different from other DNAs in the current pool. This is an example of "successful" DNA.
 
-    ./bin/lab 143146345-0.5.0.history --primary
+    ./bin/lab 143146345-0.5.0.exp --primary
 
 You'll get a DNA identification serial - for example, say you get id 268828.
 
 Now export the whole germline of the primary DNA - that is, the line of DNAs that goes from the original ancestor to the primary DNA, through the generations. Save it to a file:
 
-    ./bin/lab 143146345-0.5.0.history --germline 268828 > germline.txt
+    ./bin/lab 143146345-0.5.0.save --germline 268828 > germline.txt
 
 Now open the file with the DNA browser:
 
@@ -32,7 +32,7 @@ You will see the original ancestor on the screen. Walk through generations with 
 
 The experiment contains historical data, like the population or the amount of food at various points in time. You can export this data as a CSV, where each line is a sample:
 
-    ./bin/lab 143146345-0.5.0.history --history > history.csv
+    ./bin/lab 143146345-0.5.0.save --history > history.csv
 
 Open the _history.csv_ file in a spreadsheet and have fun making charts, or anything you want to do with it.
 
