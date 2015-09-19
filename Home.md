@@ -6,6 +6,7 @@ If you want to dig into mad science:
   * [[Running Experiments]]
   * [[Analyzing Data]]  
   * [[Workflow Examples]]  
+  * [[Digging into the Database]]  
 
 If you want to explore the source or contribute:  
   * [Contributor Notes](https://github.com/nusco/narjillos/blob/master/CONTRIBUTOR.md)
