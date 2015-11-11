@@ -2,7 +2,7 @@ There are two sources of energy in the dish: food and the atmosphere. By breathi
 
 The atmosphere contains four chemical elements: Oxygen (O), Hydrogen (H), Nitrogen (N) and "Element X", also known as _the Catalyst_. The rules of breathing are complicated, but the result is simple. First, here are the rules:
 
-* Each Narjillo can breath O, H, or N, depending on its dominant color: for example, a narjillo that is mostly red will breathe O, while a narjillo that is mostly green will breathe H.
+* Each Narjillo can breathe O, H, or N, depending on its dominant color: for example, a narjillo that is mostly red will breathe O, while a narjillo that is mostly green will breathe H.
 * As it breathes, the narjillo converts that element to another element, that is determined by its genes. For example, it can convert O to N. None of these three elements is ever created or destroyed-only converted to another element. This means that the amount of O, H, and N in the atmosphere varies all the time, but their total sum is a constant.
 * A narjillo can never convert an element into itself (narjillos that are born with a set of genes that convert, for example, O to O, are out of luck, and cannot breathe at all).
 * As it breathes, the narjillo gains energy. The amount of energy it gains is proportional to the density of its breathed element in the atmosphere. For example, if the atmosphere is mostly N, then a narjillo that breathes N can live and prosper on breathing alone, even without ever eating food. On the other hand, if the atmosphere is mostly O and H, then a narjillo that breathes N gains little or no energy from breathing.
