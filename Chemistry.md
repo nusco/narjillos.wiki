@@ -1,4 +1,4 @@
-There are two sources of energy in the dish: food and the atmosphere. By breathing the elements in the atmosphere, a narjillo can survive and reproduce successfully even without ever consuming food.
+There are two sources of energy in the dish: food, and the atmosphere. A narjillo that is very good at breathing can get a lot of energy from the atmosphere, and maybe even survive and reproduce successfully without ever consuming food.
 
 The atmosphere contains four chemical elements:
 
