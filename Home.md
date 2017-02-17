@@ -10,7 +10,6 @@ If you want to dig into mad science:
   * [[Digging into the Database]]  
 
 If you want to explore the source or contribute:  
-  * [Contributor Notes](https://github.com/nusco/narjillos/blob/master/CONTRIBUTOR.md)
   * [[Running the Code]]
   * [Contributor Code of Conduct](https://github.com/nusco/narjillos/blob/master/code_of_conduct.md)
 
