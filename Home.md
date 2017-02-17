@@ -1,5 +1,5 @@
 If you just want to run Narjillos and understand what's happening:  
-  * [Official Page](http://nusco.github.io/narjillos/) with all the basics.  
+  * [Project Page](http://nusco.github.io/narjillos/) with all the basics.  
   * [[Chemistry]]
   * [[Some More Features]]
 
