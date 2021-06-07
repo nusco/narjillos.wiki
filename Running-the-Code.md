@@ -4,7 +4,7 @@ To code Narjllos, you need:
 
 * The [Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-* [Gradle](https://gradle.org/). On my Mac, I installed it via Homebrew:
+* [Gradle 7](https://gradle.org/) or later. On my Mac, I installed it via Homebrew:
 
         brew install gradle
 
