@@ -2,7 +2,7 @@ To code Narjllos, you need:
 
 * Git
 
-* The [Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* The [Java JDK 25](https://jdk.java.net/25/)
 
 * [Gradle 7](https://gradle.org/) or later. On my Mac, I installed it via Homebrew:
 
